@@ -1,0 +1,44 @@
+.flash-notice {
+  color: green;
+  margin-bottom: 15px;
+}
+
+.flash-alert {
+  color: red;
+  margin-bottom: 15px;
+}
+
+/* テーブルレイアウト用 */
+.article-table {
+  border: 1px solid #333;
+  margin-top: 5px;
+}
+
+.article-table th,
+.article-table td {
+  border: 1px solid #333;
+  padding: 2px 5px;
+}
+
+.width-200 {
+  width: 200px;
+}
+
+.width-350 {
+  width: 350px;
+}
+
+/* フォーム・ボタン調整用 */
+.form-group {
+  margin-bottom: 12px;
+}
+
+.width-300 {
+  width: 300px;
+}
+
+.action-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
